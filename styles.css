@@ -1,0 +1,34 @@
+body{
+    display: flex;
+    flex-direction: row;
+    background-color: blueviolet;
+    align-items: center;
+    justify-items: center;
+   
+}
+.login{
+    height: 200px;
+    width: 300px;
+    align-content: center;
+    background-color: white;
+}
+.first{
+
+    margin-left: 30%;
+    margin-top: 10%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    width:300px;
+}
+.btn{
+    width: 175px;
+    color: white;
+    background-color: blueviolet;
+}
+h2{
+    text-decoration: underline;
+}
+h4{
+
+}
